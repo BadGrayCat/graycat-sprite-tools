@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graycat-sprite-tools"
+version = "0.1.0"
+description = "Contour-aware sprite sheet extraction and consistent frame alignment for 2D animation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["Pillow>=10", "numpy>=1.24", "scipy>=1.10"]
+
+[project.scripts]
+graycat-sprites = "graycat_sprites.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
